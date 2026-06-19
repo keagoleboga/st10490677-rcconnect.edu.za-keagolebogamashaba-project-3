@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enquiry | Helping Hands</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        /* NAVBAR */
+        nav {
+            background-color: #2c3e50;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* HERO */
+        .hero {
+            background-color: #27ae60;
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        /* FORM SECTION */
+        .enquiry {
+            max-width: 700px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            background-color: #27ae60;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #219150;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="CONTACT PAGE.HTML">Contact</a>
+    <a href="equiry.html">Enquiry</a>
+    <a href="gallery.html">Gallery</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Make an Enquiry</h1>
+    <p>Send us your questions or requests and we will get back to you.</p>
+</section>
+
+<!-- ENQUIRY FORM -->
+<section class="enquiry">
+    <h2>Enquiry Form</h2>
+
+    <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+
+        <select required>
+            <option value="">Select Enquiry Type</option>
+            <option>Donation</option>
+            <option>Volunteer</option>
+            <option>General Question</option>
+            <option>Support Request</option>
+        </select>
+
+        <input type="text" placeholder="Subject" required>
+
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+
+        <button type="submit">Submit Enquiry</button>
+    </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>Helping Hands Community Outreach © 2026</p>
+</footer>
+<script src="script.js"></script>
+
+</body>
+</html>
